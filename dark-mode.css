@@ -1,0 +1,79 @@
+:root {
+  --bg: #ffffff;
+  --text: #000000;
+  --card: #f8f8f8;
+  --surface: #ffffff;
+  --border: rgba(0, 0, 0, 0.15);
+  --primary: #ff69b4;
+  --primary-hover: #00008B;
+  --shadow: rgba(0, 0, 0, 0.14);
+  --input-bg: #ffffff;
+  --input-text: #000000;
+}
+
+html.dark {
+  --bg: #121212;
+  --text: #eeeeee;
+  --card: #1d1d1d;
+  --surface: #1a1a1a;
+  --border: rgba(255, 255, 255, 0.12);
+  --primary: #bb86fc;
+  --primary-hover: #3700b3;
+  --shadow: rgba(0, 0, 0, 0.7);
+  --input-bg: #222222;
+  --input-text: #ffffff;
+}
+
+/* Overrides to ensure dark mode applies on top of the existing inline rules */
+html.dark body {
+  background-color: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+html.dark header,
+html.dark footer,
+html.dark nav.top-nav,
+html.dark nav.bottom-nav {
+  background-color: var(--surface) !important;
+  color: var(--text) !important;
+  box-shadow: 0 0 10px var(--border) !important;
+}
+
+html.dark nav a,
+html.dark button,
+html.dark input,
+html.dark textarea {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  color: #000000 !important;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.35) !important;
+}
+
+html.dark nav a:hover,
+html.dark button:hover {
+  background-color: var(--primary-hover) !important;
+  color: #ffffff !important;
+}
+
+html.dark .container {
+  background-color: var(--card) !important;
+  box-shadow: 0 0 10px var(--border) !important;
+}
+
+html.dark input,
+html.dark textarea {
+  background-color: var(--input-bg) !important;
+  color: var(--input-text) !important;
+  border: 2px solid var(--primary) !important;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.4) !important;
+}
+
+html.dark .book-btn {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.35) !important;
+}
+
+html.dark .book-btn:hover {
+  background-color: var(--primary-hover) !important;
+}
